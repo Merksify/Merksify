@@ -5,7 +5,7 @@ My name is Marko, im an artist, editor and i have a passion for customizing shit
 <br>
 <b> Artwork:@Ceylanokku on most social medias<br>
 <br>
-<b>OS:</b> Windows 11 Home (Sometimes experiments with Cachy OS)<br>
+<b>OS:</b> Fedora (used to use windows but cmon linux is just better)<br>
 <b>Terminal:</b> Windows Terminal<br>
 <b>CPU:</b> Intel(R) Core(TM) 5 210H @ 2.688GHz<br>
 <b>GPU:</b> NVIDIA GeForce RTX 5060 Laptop GPU<br>
